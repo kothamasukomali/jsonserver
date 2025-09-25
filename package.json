@@ -4,11 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-<<<<<<< HEAD
+
     "start": "node index.js"
-=======
-   "start": "node index.js"
->>>>>>> 2c359a59cb8a057ea0cd399a523f53db7740be4b
+
   },
   "repository": {
     "type": "git",
