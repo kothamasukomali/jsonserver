@@ -1,0 +1,34 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Komali Kothamasu",
+      "email": "komali@example.com",
+      "course": "Full Stack Development"
+    },
+    {
+      "id": 2,
+      "name": "Rahul Sharma",
+      "email": "rahul.sharma@example.com",
+      "course": "Data Science"
+    },
+    {
+      "id": 3,
+      "name": "Priya Verma",
+      "email": "priya.verma@example.com",
+      "course": "Java Programming"
+    },
+    {
+      "id": 4,
+      "name": "Ankit Rao",
+      "email": "ankit.rao@example.com",
+      "course": "Web Development"
+    },
+    {
+      "id": 5,
+      "name": "Sravani G",
+      "email": "sravani.g@example.com",
+      "course": "Python with Django"
+    }
+  ]
+}

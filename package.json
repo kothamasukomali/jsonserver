@@ -1,0 +1,28 @@
+{
+  "name": "jsonserver",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+<<<<<<< HEAD
+    "start": "node index.js"
+=======
+   "start": "node index.js"
+>>>>>>> 2c359a59cb8a057ea0cd399a523f53db7740be4b
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kothamasukomali/jsonserver.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kothamasukomali/jsonserver/issues"
+  },
+  "homepage": "https://github.com/kothamasukomali/jsonserver#readme",
+  "devDependencies": {
+    "json-server": "^0.17.1"
+  }
+}
